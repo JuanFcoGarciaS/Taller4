@@ -31,7 +31,7 @@ public class SistemaFacturas extends JFrame {
     private ArrayList<ManejoFacturas> listaDeFacturas = new ArrayList<>();
     private static final String ARCHIVO = "facturas.txt";
     public SistemaFacturas() {
-        setTitle("Sistema de Facturas");
+        setTitle("Sistema de Facturas - @JuanFco.Garcia");
         setSize(250, 500);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new GridLayout(3, 1, 10, 20));
